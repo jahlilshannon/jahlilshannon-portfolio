@@ -1,6 +1,6 @@
 # jahlilshannon.netlify.app
 
-Personal portfolio. One self-contained HTML file plus an `assets/` folder (photo, resume PDF, preview images). No build step, no dependencies.
+Personal portfolio. One self-contained HTML file plus an `assets/` folder (photo and preview images). No build step, no dependencies.
 
 ## Editing
 
@@ -13,6 +13,8 @@ git commit -am "Update <what changed>"
 git push -u origin <short-description>
 gh pr create --fill
 ```
+
+For an AI review, comment `@coderabbitai review` on the PR. This repository has fewer than 10 stars, so CodeRabbit does not review automatically. Its settings are in `.coderabbit.yaml`, including an instruction to flag anything that looks like employer-internal information.
 
 Then open the Netlify deploy preview linked on the PR, check it on a phone and a laptop, and merge. Netlify deploys `main` automatically.
 
