@@ -4,3 +4,8 @@
 631 stories
 2,166
 SAFe [56] Agilist
+16-team
+Live four weeks
+60 merged pull requests
+about 900 automated tests
+roughly 30 report
