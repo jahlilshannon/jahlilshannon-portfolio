@@ -9,3 +9,10 @@ Live four weeks
 60 merged pull requests
 about 900 automated tests
 roughly 30 report
+\$[0-9][0-9,.]*[kmb]?( [a-z]+)? (of|in|on|for) (ai|llm|models?|tokens?|api|tools?|tooling|copilot|claude|openai)\b
+\b(ai|llm|token|api|tool|tooling|model|copilot|claude)( [a-z]+)? (usage|spend|spending|cost|costs|budget|bill)\b([^$.]|\.[^ ])*\$[0-9]
+technical preview
+\bsecurity (event|exception|breach|incident)s?\b
+\bgovernance( [a-z-]+)? (approval|sign-off|signoff)
+\bapproved by .{0,60}governance
+\bincidents?\b
